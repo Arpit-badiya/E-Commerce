@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800;900&family=Lato:ital,wght@0,300;0,400;0,700;1,400&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1560BD;
+  --color-primary-dark: #0E4F9D;
+  --color-primary-light: #EEF4FF;
+  --color-accent: #FF6D00;
+  --color-accent-dark: #E55C00;
+  --color-sale: #E30B5C;
+  --color-success: #138808;
+  --color-warning: #FF9800;
+  --color-shopbg: #F1F3F6;
+  --color-dark: #212121;
+  --color-muted: #878787;
+  --color-edge: #E0E0E0;
+
+  --font-heading: 'Urbanist', sans-serif;
+  --font-body: 'Lato', sans-serif;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Lato', sans-serif;
+    background-color: #F1F3F6;
+    color: #212121;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Urbanist', sans-serif;
+  }
+}
+
+@utility scrollbar-hidden {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
